@@ -135,6 +135,9 @@ const Home: React.FC = () => {
 
   return (
     <div className="h-screen w-screen bg-white flex flex-col relative overflow-hidden font-sans select-none">
+      <header className="bg-[#d9534f] text-white px-4 py-2 flex items-center justify-center gap-3 shadow-md z-30">
+        <span className="text-xs font-black uppercase tracking-widest">Have a productive working day</span>
+      </header>
       {notification && (
         <Notification 
           message={notification.msg} 
