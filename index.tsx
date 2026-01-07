@@ -1,7 +1,8 @@
+
 import React, { useEffect } from 'react';
 import ReactDOM from 'react-dom/client';
-import App from './brilliant-fingerprint-main/App';
-import { seedService } from './brilliant-fingerprint-main/services/seedService';
+import App from './App';
+import { seedService } from './services/seedService';
 
 const Root: React.FC = () => {
   useEffect(() => {
